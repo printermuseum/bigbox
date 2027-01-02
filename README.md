@@ -21,7 +21,7 @@ This is a copy kept by the Printer Museum. The files are unchanged; the zip file
 | `parts-list/` | E3D's bill of materials, `bom.ods` (from `bom.zip`) |
 | `sd-card/` | What came on the SD card: a test model and test G-code (from `SD_Card.zip`) |
 | `photos/` | The two pictures on the Thingiverse page |
-| `thingiverse/` | The description and licence notes that came with the download |
+| `thingiverse/` | The description and license notes that came with the download |
 
 The STEP and 123D files hold the printed parts, not an assembly of the whole printer.
 
@@ -31,7 +31,7 @@ The file names give three versions of the design: **Pro v1.1**, **Dual v1.0** an
 
 E3D's build manual lists the printers sold as Pro and Dual (version 1.0, from the Kickstarter) and Pro Hybrid Titan and Dual Hybrid Titan (version 1.1).
 
-## Licence
+## License
 
 [Creative Commons Attribution-ShareAlike 4.0](LICENSE) (CC BY-SA 4.0).
 
@@ -46,6 +46,6 @@ The test model `sd-card/3DBenchy.stl` is [#3DBenchy](https://www.3dbenchy.com/li
 
 - Firmware: [printermuseum/Marlin-3](https://github.com/printermuseum/Marlin-3), a fork of BigBox3D/Marlin (GPL 3). Branches `Pro`, `Dual`, `Hybrid-Pro` and `Hybrid-Dual`.
 - Build manual: [e3d-big-box-manual-rebuild](https://github.com/printermuseum/e3d-big-box-manual-rebuild), rebuilt from the Internet Archive by Jeremy Ottesen.
-- Changes made by owners are other people's work with their own licences.
+- Changes made by owners are other people's work with their own licenses.
 
 `MANIFEST.tsv` lists every file with its SHA-256 and size. Something missing or wrong? [Open an issue](https://github.com/printermuseum/archives/issues).
